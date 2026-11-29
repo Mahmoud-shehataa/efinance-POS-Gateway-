@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <p align="center">
   <img src="static/logo.png" alt="eFinance Logo" width="360">
 </p>
