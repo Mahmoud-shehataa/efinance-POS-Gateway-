@@ -14,14 +14,7 @@ A robust, enterprise-grade, thread-safe POS transaction processing system. This 
 1. [Project Overview](#project-overview)
 2. [Architecture](#architecture)
 3. [End-to-End System Flow](#end-to-end-system-flow)
-4. [Engineering Challenges & Solutions](#engineering-challenges--solutions)
-5. [Comprehensive Code Documentation](#comprehensive-code-documentation)
-   - [server.py](#1-serverpy)
-   - [client.py & clien.py](#2-clientpy--clienpy)
-   - [app.py](#3-apppy)
-   - [Socket.py](#4-socketpy)
-   - [test_suite.py](#5-test_suitepy)
-6. [Setup and Execution Guide](#setup-and-execution-guide)
+4. [Setup and Execution Guide](#setup-and-execution-guide)
 
 ---
 
