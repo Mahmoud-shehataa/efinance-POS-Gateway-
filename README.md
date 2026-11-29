@@ -7,6 +7,7 @@
 
 A robust, enterprise-grade, thread-safe POS transaction processing system. This project provides a stateful TCP socket server for handling financial settlements, POS terminal configurations, firmware updates, and liveness heartbeats, backed by persistent SQLite storage and an asynchronous Flask REST API and management dashboard.
 
+![alt text](image.png)
 ---
 
 ## Table of Contents
@@ -219,8 +220,5 @@ Simulates a physical terminal sending transactions:
 ```powershell
 .\env\Scripts\python.exe client.py
 ```
-*Select option `1` to send a settlement, `2` for configuration, `3` for update, or `4` for heartbeat.*
+
 =======
-# efinance-POS-Gateway-
-A robust, enterprise-grade, thread-safe POS transaction processing system.
->>>>>>> a71f505e481080087f2c8af0ef2d23d7c52fbe95
