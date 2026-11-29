@@ -13,8 +13,7 @@ A robust, enterprise-grade, thread-safe POS transaction processing system. This 
 ## Table of Contents
 1. [Project Overview](#project-overview)
 2. [Architecture](#architecture)
-3. [End-to-End System Flow](#end-to-end-system-flow)
-4. [Setup and Execution Guide](#setup-and-execution-guide)
+3. [Setup and Execution Guide](#setup-and-execution-guide)
 
 ---
 
