@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="static/logo.png" alt="eFinance Logo" width="360">
 </p>
@@ -381,3 +382,7 @@ Simulates a physical terminal sending transactions:
 .\env\Scripts\python.exe client.py
 ```
 *Select option `1` to send a settlement, `2` for configuration, `3` for update, or `4` for heartbeat.*
+=======
+# efinance-POS-Gateway-
+A robust, enterprise-grade, thread-safe POS transaction processing system.
+>>>>>>> a71f505e481080087f2c8af0ef2d23d7c52fbe95
